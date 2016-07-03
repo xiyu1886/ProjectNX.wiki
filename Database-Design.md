@@ -1,4 +1,4 @@
-# Database Design # 
+# Database Design
 ## Student ##
     ### id ### varchar(20) PK
     ### name ### varchar(16) NN UQ
