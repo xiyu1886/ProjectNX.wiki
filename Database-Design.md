@@ -1,5 +1,5 @@
 # Database Design
-## Student ##
+## Student
 ### id ### varchar(20) PK
 ### name ### varchar(16) NN UQ
 ### password ### varchar(16) NN
