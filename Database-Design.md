@@ -4,8 +4,9 @@
 
 ***
 
-## Student
+## Student  
 **id**|varchar(20)|PK  
+:-:|:-:|:-:
 **name**|varchar(16)|NN UQ  
 **password**|varchar(16)|NN  
 **department_id**|int|NN  
@@ -16,6 +17,7 @@
 
 ## Admin
 **id**|varchar(20)|PK  
+:-:|:-:|:-:
 **name**|varchar(16)|NN UQ  
 **password**|varchar(16)|NN  
 
@@ -23,6 +25,7 @@
 ***
 ## Teacher
 **id**|varchar(20)|PK  
+:-:|:-:|:-:
 **name**|varchar(16)|NN UQ  
 **password**|varchar(16)|NN  
 **department_id**|int|NN  
