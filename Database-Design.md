@@ -1,6 +1,7 @@
 # Database Design
 ## Student
-**id** varchar(20) PK  
+:-:|:-:|:-:
+**id**|varchar(20)|PK  
 **name** varchar(16) NN UQ  
 **password** varchar(16) NN  
 **department_id** int NN  
