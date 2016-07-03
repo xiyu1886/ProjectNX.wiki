@@ -5,8 +5,8 @@
 ***
 
 ## Student  
-**属性名**|**数据类型**|**约束**
-:-:|:-:|:-:
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
 id|varchar(20)|PK  
 name|varchar(16)|NN UQ  
 password|varchar(16)|NN  
@@ -17,8 +17,8 @@ class_id|varchar(16)|NN
 ***
 
 ## Admin
-**属性名**|**数据类型**|**约束**
-:-:|:-:|:-:
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
 id|int|PK  
 name|varchar(16)|NN UQ  
 password|varchar(16)|NN  
@@ -26,16 +26,16 @@ password|varchar(16)|NN
 
 ***
 ## Department
-**属性名**|**数据类型**|**约束**
-:-:|:-:|:-:
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
 id|int|PK  
 name|varchar(16)|NN UQ  
 
 
 ***
 ## Teacher
-**属性名**|**数据类型**|**约束**
-:-:|:-:|:-:
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
 id|int|PK  
 name|varchar(16)|NN UQ  
 password|varchar(16)|NN  
@@ -44,33 +44,34 @@ department_id|int|NN FK(Department)
 
 ***
 ## Course
-**属性名**|**数据类型**|**约束**
-:-:|:-:|:-:
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
 id|varchar(20)|PK  
 name|varchar(16)|NN UQ  
 department_id|int|NN FK(Department)
 
 ***
 ## Group
-**属性名**|**数据类型**|**约束**
-:-:|:-:|:-:  
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
 id|int|PK  
 course_id|varchar(20)|NN FK(Course)
 status|boolean|NN
+max_member|int|NN
 
 
 ***
 ## Teacher_course
-**属性名**|**数据类型**|**约束**
-:-:|:-:|:-:  
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
 id|int|PK
 teachaer_id|int|NN FK(Teacher)  
 course_id|varchar(20)|NN FK(Course)  
 
 ***
 ## Student_course
-**属性名**|**数据类型**|**约束**
-:-:|:-:|:-:  
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
 id|int|PK
 student_id|varchar(20)|NN FK(Student)
 course_id|varchar(20)|NN FK(Course)
