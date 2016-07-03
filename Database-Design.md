@@ -57,7 +57,7 @@ department_id|int|NN FK(Department)
 id|int|PK  
 course_id|varchar(20)|NN FK(Course)
 status|boolean|NN
-max_member|int|NN
+max_member|int|NN  
 
 
 ***
@@ -75,3 +75,35 @@ course_id|varchar(20)|NN FK(Course)
 id|int|PK
 student_id|varchar(20)|NN FK(Student)
 course_id|varchar(20)|NN FK(Course)
+
+***
+
+
+## Student_homework
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
+id|bigint|PK
+student_id|varchar(20)|NN FK(Student)
+course_id|varchar(20)|NN FK(student)
+file_path|varchar(100)|NN  
+score|int|NN  
+
+
+***
+## Group_homework
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
+id|bigint|PK
+student_id|varchar(20)|NN FK(Student)
+group_id|int|NN FK(Student)  
+score|int|NN  
+
+
+***
+## Resource
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
+id|bigint|PK
+teacher_id|int|NN FK(Teacher)
+course_id|varchar(20)|NN FK(Course)
+path|varchar(100)|NN
