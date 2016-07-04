@@ -38,6 +38,7 @@ end_time|int|NN|周次
 postition|varchar(45)|
 schedule|varchar(45)|上课时间
 category|boolean|NN|是否为组队课程
+description|varchar(100)| |课程描述
 
 
 ***
