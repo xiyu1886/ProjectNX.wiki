@@ -36,7 +36,7 @@ semester|int|NN|1:秋季 2：春季 3：夏季
 start_time|int|NN|周次
 end_time|int|NN|周次
 postition|varchar(45)|
-schedule|varchar(45)|
+schedule|varchar(45)|上课时间
 category|boolean|NN|是否为组队课程
 
 
