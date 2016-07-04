@@ -31,6 +31,8 @@ name|varchar(20)|NN UQ
 id|varchar(20)|PK  
 name|varchar(16)|NN UQ  
 department_id|int|NN FK(Department)
+year|int|NN
+semester|int|NN|1:秋季 2：春季 3：夏季
 start_time|int|NN|周次
 end_time|int|NN|周次
 postition|varchar(45)|
