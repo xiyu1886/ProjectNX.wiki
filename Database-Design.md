@@ -31,6 +31,12 @@ name|varchar(20)|NN UQ
 id|varchar(20)|PK  
 name|varchar(16)|NN UQ  
 department_id|int|NN FK(Department)
+start_time|timestamp|NN
+end_time|timestamp|NN
+postition|varchar(45)|
+schedule|varchar(45)|
+category|boolean|NN|是否为组队课程
+
 
 ***
 ## Group
