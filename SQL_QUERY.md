@@ -9,5 +9,5 @@ ON course_list.course_id = course.id
 SELECT user.name FROM(  
     SELECT * FROM teacher_course  
     WHERE course_id = ?  
-)AS teacher_list INNER JOIN teacher
+)AS teacher_list INNER JOIN user  
 ON teacher_list.teacher_id = user.id
