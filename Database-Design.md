@@ -106,6 +106,8 @@ homework_id|bigint|NN FK(Homework)
 id|bigint|PK
 student_id|varchar(20)|NN FK(Student)
 group_id|int|NN FK(Student)  
+course_id|varchar(20)|NN FK(Course)  
+file_path|varchar(100)|NN
 score|int|NN   initial=0
 homework|bigint|NN FK(Homework)
 
