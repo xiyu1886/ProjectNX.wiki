@@ -58,6 +58,15 @@ id|int|PK
 course_id|varchar(20)|NN FK(Course)
 status|boolean|NN
 max_member|int|NN  
+manager|varchar(20)|NN FK(Student)  
+
+***
+## Student_Group
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
+id|bigint|PK
+student_id|varchar(20)|NN FK(Student)
+group_id|bigint|NN FK(Group)
 
 
 ***
