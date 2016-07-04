@@ -1,4 +1,5 @@
 ## 通过一个学生的ID查询此学生的所有课程  
+'sql'
 '''python
 SELECT course.* FROM (  
     SELECT * FROM student_course  
