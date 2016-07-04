@@ -21,7 +21,7 @@ character|int|NN (1,2,3)|1:学生 2:教师 3:教务
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|int|PK  
-name|varchar(16)|NN UQ  
+name|varchar(20)|NN UQ  
 
 
 ***
