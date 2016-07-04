@@ -131,3 +131,4 @@ id|varchar(45)|PK
 receiver_id|varchar(20)|NN FK(User)
 text|varchar(100)|NN
 time|timestamp|NN
+status|boolean|NN|True:已读 False:未读
