@@ -120,3 +120,13 @@ id|varchar(20)|PK
 teacher_id|int|NN FK(User)
 course_id|varchar(20)|NN FK(Course)
 path|varchar(100)|NN
+
+
+***
+## message
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
+id|varchar(45)|PK
+receiver_id|varchar(20)|NN FK(User)
+text|varchar(100)|NN
+time|timestamp|NN
