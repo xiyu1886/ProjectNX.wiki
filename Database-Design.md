@@ -10,9 +10,9 @@
 id|varchar(20)|PK  
 name|varchar(16)|NN  
 password|varchar(16)|NN  
-department_id|int|NN  
-department_name|varchar(20)|NN  
-class_id|varchar(16)|NN  
+department_id|int|
+department_name|varchar(20)|
+class_id|varchar(16)|
 character|int|NN (1,2,3)|1:学生 2:教师 3:教务 
 
 
