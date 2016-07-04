@@ -86,6 +86,17 @@ student_id|varchar(20)|NN FK(Student)
 course_id|varchar(20)|NN FK(Course)
 
 ***
+## Homework
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:  
+id|bigint|PK
+course_id|varchar(20)|NN FK(Course)
+max_score|int|NN
+start_time|timestamp|NN
+deadline|timestamp|NN
+
+
+***
 
 
 ## Student_homework
@@ -119,14 +130,3 @@ id|bigint|PK
 teacher_id|int|NN FK(Teacher)
 course_id|varchar(20)|NN FK(Course)
 path|varchar(100)|NN
-
-
-***
-## Homework
-**属性名**|**数据类型**|**约束**|**注释**
-:-:|:-:|:-:|:-:  
-id|bigint|PK
-course_id|varchar(20)|NN FK(Course)
-max_score|int|NN
-start_time|timestamp|NN
-deadline|timestamp|NN
