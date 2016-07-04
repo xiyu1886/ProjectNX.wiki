@@ -4,7 +4,7 @@
 
 ***
 
-## Student  
+## User  
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK  
@@ -13,15 +13,7 @@ password|varchar(16)|NN
 department_id|int|NN  
 department_name|varchar(20)|NN  
 class_id|varchar(16)|NN  
-
-***
-
-## Admin
-**属性名**|**数据类型**|**约束**|**注释**
-:-:|:-:|:-:|:-:
-id|varchar(20)|PK  
-name|varchar(16)|NN UQ  
-password|varchar(16)|NN  
+character|int|NN (1,2,3)|1:学生 2:教师 3:教务 
 
 
 ***
@@ -30,16 +22,6 @@ password|varchar(16)|NN
 :-:|:-:|:-:|:-:
 id|int|PK  
 name|varchar(16)|NN UQ  
-
-
-***
-## Teacher
-**属性名**|**数据类型**|**约束**|**注释**
-:-:|:-:|:-:|:-:
-id|varchar(20)|PK  
-name|varchar(16)|NN UQ  
-password|varchar(16)|NN  
-department_id|int|NN FK(Department)  
 
 
 ***
@@ -58,14 +40,14 @@ id|varchar(20)|PK
 course_id|varchar(20)|NN FK(Course)
 status|boolean|NN
 max_member|int|NN  
-manager|varchar(20)|NN FK(Student)  
+manager|varchar(20)|NN FK(User)  
 
 ***
 ## Student_Group
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
-student_id|varchar(20)|NN FK(Student)
+student_id|varchar(20)|NN FK(User)
 group_id|bigint|NN FK(Group)
 
 
@@ -74,7 +56,7 @@ group_id|bigint|NN FK(Group)
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
-teachaer_id|int|NN FK(Teacher)  
+teachaer_id|int|NN FK(User)  
 course_id|varchar(20)|NN FK(Course)  
 
 ***
@@ -82,7 +64,7 @@ course_id|varchar(20)|NN FK(Course)
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
-student_id|varchar(20)|NN FK(Student)
+student_id|varchar(20)|NN FK(User)
 course_id|varchar(20)|NN FK(Course)
 
 ***
@@ -103,8 +85,8 @@ deadline|timestamp|NN
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
-student_id|varchar(20)|NN FK(Student)
-course_id|varchar(20)|NN FK(student)
+student_id|varchar(20)|NN FK(User)
+course_id|varchar(20)|NN FK(Course)
 file_path|varchar(100)|NN  
 score|int|NN initial=0   
 homework_id|bigint|NN FK(Homework)
@@ -115,7 +97,7 @@ homework_id|bigint|NN FK(Homework)
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
-student_id|varchar(20)|NN FK(Student)
+student_id|varchar(20)|NN FK(User)
 group_id|int|NN FK(Student)  
 course_id|varchar(20)|NN FK(Course)  
 file_path|varchar(100)|NN
@@ -127,6 +109,6 @@ homework|bigint|NN FK(Homework)
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
-teacher_id|int|NN FK(Teacher)
+teacher_id|int|NN FK(User)
 course_id|varchar(20)|NN FK(Course)
 path|varchar(100)|NN
