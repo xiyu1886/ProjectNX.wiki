@@ -103,8 +103,8 @@ group_id|varchar(20)| | 如果是小组作业，不为空
 course_id|varchar(20)|NN FK(Course)
 file_path|varchar(100)| 
 score|int|NN initial=0   
-homework_id|bigint|NN FK(Task)  
-text|varchar(512)| |
+task_id|varchar(20)|NN FK(Task)  
+text|varchar(1024)| |
 
 
 ***
