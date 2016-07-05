@@ -94,29 +94,16 @@ category|boolean|NN|是否是组队作业
 ***
 
 
-## Student_homework
+## Homework
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
 student_id|varchar(20)|NN FK(User)
+group_id|varchar(20)| | 如果是小组作业，不为空
 course_id|varchar(20)|NN FK(Course)
 file_path|varchar(100)| 
 score|int|NN initial=0   
 homework_id|bigint|NN FK(Task)  
-text|varchar(512)| |
-
-
-***
-## Group_homework
-**属性名**|**数据类型**|**约束**|**注释**
-:-:|:-:|:-:|:-:
-id|varchar(20)|PK
-student_id|varchar(20)|NN FK(User)
-group_id|int|NN FK(Student)  
-course_id|varchar(20)|NN FK(Course)  
-file_path|varchar(100)|
-score|int|NN   initial=0
-homework|bigint|NN FK(Task)
 text|varchar(512)| |
 
 
