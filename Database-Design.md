@@ -122,9 +122,12 @@ text|varchar(512)| |
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
+father_id|varchar(20)|FK(Resource)|
+name|varchar(45)|NN|
+lastchange|timestamp|NN
 teacher_id|int|NN FK(User)
-course_id|varchar(20)|NN FK(Course)
 path|varchar(100)|NN
+isfolder|boolean|NN
 
 
 ***
