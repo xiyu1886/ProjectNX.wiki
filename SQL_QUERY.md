@@ -12,12 +12,12 @@ SELECT user.name FROM(
 )AS teacher_list INNER JOIN user  
 ON teacher_list.teacher_id = user.id 
 
-## 通过一个学生和作业任务找到此学生的作业
-SELECT * FROM homework
+## 通过一个学生和作业任务找到此学生的作业  
+SELECT * FROM homework  
 WHERE task_id = ? AND user_id = ?
 
-##通过一个学生和作业任务找到此学生的组作业
-SELECT homework.* FROM 
-student_group INNER JOIN homework
-ON student_group.group_id = homework.group_id
-WHERE student_group.student_id =? AND homework.task_id = ?
+##通过一个学生和作业任务找到此学生的组作业  
+SELECT homework.* FROM   
+student_group INNER JOIN homework  
+ON student_group.group_id = homework.group_id  
+WHERE student_group.student_id =? AND homework.task_id = ?  
