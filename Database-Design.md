@@ -91,6 +91,7 @@ deadline|timestamp|NN
 istext|boolean|NN|是否是文本类作业
 category|boolean|NN|是否是组队作业
 status|boolean|NN|是否已到期
+name|varchar(20)|NN
 
 
 ***
