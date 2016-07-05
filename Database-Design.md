@@ -85,6 +85,7 @@ course_id|varchar(20)|NN FK(Course)
 max_score|int|NN
 start_time|timestamp|NN
 deadline|timestamp|NN
+istext|boolean|NN|是否是文本类作业
 
 
 ***
@@ -96,9 +97,10 @@ deadline|timestamp|NN
 id|varchar(20)|PK
 student_id|varchar(20)|NN FK(User)
 course_id|varchar(20)|NN FK(Course)
-file_path|varchar(100)|NN  
+file_path|varchar(100)| 
 score|int|NN initial=0   
-homework_id|bigint|NN FK(Homework)
+homework_id|bigint|NN FK(Homework)  
+text|varchar(512)| |
 
 
 ***
@@ -109,9 +111,11 @@ id|varchar(20)|PK
 student_id|varchar(20)|NN FK(User)
 group_id|int|NN FK(Student)  
 course_id|varchar(20)|NN FK(Course)  
-file_path|varchar(100)|NN
+file_path|varchar(100)|
 score|int|NN   initial=0
 homework|bigint|NN FK(Homework)
+text|varchar(512)| |
+
 
 ***
 ## Resource
