@@ -103,6 +103,7 @@ name|varchar(20)|NN
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
 student_id|varchar(20)|NN FK(User)
+student_name|varchar(20)|NN|
 group_id|varchar(20)| | 如果是小组作业，不为空
 course_id|varchar(20)|NN FK(Course)
 file_path|varchar(100)| 
