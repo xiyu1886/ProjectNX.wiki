@@ -77,7 +77,7 @@ student_id|varchar(20)|NN FK(User)
 course_id|varchar(20)|NN FK(Course)
 
 ***
-## Tast
+## Task
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:  
 id|varchar(20)|PK
@@ -86,6 +86,7 @@ max_score|int|NN
 start_time|timestamp|NN
 deadline|timestamp|NN
 istext|boolean|NN|是否是文本类作业
+category|boolean|NN|是否是组队作业
 
 
 ***
