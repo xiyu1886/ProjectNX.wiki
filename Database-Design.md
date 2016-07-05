@@ -109,6 +109,7 @@ file_path|varchar(100)|
 score|int|NN initial=0   
 task_id|varchar(20)|NN FK(Task)  
 text|varchar(1024)| |
+comment|varchar(256)| |教师评语
 
 
 ***
