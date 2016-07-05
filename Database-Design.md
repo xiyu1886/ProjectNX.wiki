@@ -82,6 +82,8 @@ course_id|varchar(20)|NN FK(Course)
 :-:|:-:|:-:|:-:  
 id|varchar(20)|PK
 course_id|varchar(20)|NN FK(Course)
+teacher_id|varchar(20)|NN FK(User)
+description|varchar(20)|
 max_score|int|NN
 start_time|timestamp|NN
 deadline|timestamp|NN
