@@ -49,7 +49,7 @@ id|varchar(20)|PK
 course_id|varchar(20)|NN FK(Course)
 status|boolean|NN
 max_member|int|NN  
-manager|varchar(20)|NN FK(User)  
+manager_id|varchar(20)|NN FK(User)  
 
 ***
 ## Student_Group
