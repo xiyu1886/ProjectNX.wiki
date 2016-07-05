@@ -16,7 +16,7 @@ ON teacher_list.teacher_id = user.id
 SELECT * FROM homework
 WHERE task_id = ? AND user_id = ?
 
-#通过一个学生和作业任务找到此学生的组作业
+##通过一个学生和作业任务找到此学生的组作业
 SELECT homework.* FROM 
 student_group INNER JOIN homework
 ON student_group.group_id = homework.group_id
