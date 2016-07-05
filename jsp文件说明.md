@@ -1,7 +1,11 @@
 * header.jsp 全页面共通的header
-* index.jsp 课程信息
 * login.jsp 登录
 * navbar.jsp 顶部黑色导航栏
 * navstudentcolumn.jsp 左侧学生导航栏
 * navteachercolumn.jsp 左侧教师导航栏
+* stu_index.jsp 学生课程信息
+* te_index.jsp 教师课程信息
+* te_homework.jsp 教师已发布作业列表
+* te_homework_list 已提交作业列表
+* te_studentlist 学生名单
 * usercenter.jsp 课程选择页面
