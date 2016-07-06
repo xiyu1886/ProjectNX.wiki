@@ -1,13 +1,20 @@
 * header.jsp 全页面共通的header
 * login.jsp 登录
 * navbar.jsp 顶部黑色导航栏
+* navbarcenter.jsp 顶部黑色导航栏（课程选择页面专用）
 * navstudentcolumn.jsp 左侧学生导航栏
 * navteachercolumn.jsp 左侧教师导航栏
 * stu_index.jsp 学生课程信息
 * stu_homework.jsp 学生作业信息
+* stu_homework_score.jsp 学生作业评分信息
 * stu_homework_submit.jsp 学生提交作业
 * te_index.jsp 教师课程信息
 * te_homework.jsp 教师已发布作业列表
+* te_homework_score.jsp 教师作业评分页面
 * te_homework_list.jsp 已提交作业列表
+* te_homework_submit.jsp 教师发布作业
+* te_homework_change.jsp 教师更改已发布作业
 * te_studentlist 学生名单
+* te_resource 教师资源页面
 * usercenter.jsp 课程选择页面
+* 
