@@ -61,6 +61,7 @@ id|varchar(20)|PK
 student_id|varchar(20)|NN FK(User)
 group_id|varchar(20)|NN FK(Group)
 course_id|varchar(20)|NN FK(Course)
+student_name|varchar(45)|NN
 
 
 ***
