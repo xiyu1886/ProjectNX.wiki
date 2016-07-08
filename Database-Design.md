@@ -46,6 +46,7 @@ description|varchar(100)| |课程描述
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK  
+name|varchar(45)|NN  
 course_id|varchar(20)|NN FK(Course)
 status|boolean|NN
 max_member|int|NN  
