@@ -122,9 +122,9 @@ id|varchar(20)|PK
 father_id|varchar(20)|FK(Resource)|
 name|varchar(45)|NN|
 lastchange|timestamp|NN
-teacher_id|int|NN FK(User)
-path|varchar(100)|NN
-isfolder|boolean|NN
+teacher_id|varchar(20)|NN FK(User)
+path|varchar(1024)|NN
+folder|boolean|NN
 
 
 ***
