@@ -48,7 +48,7 @@ description|varchar(100)| |课程描述
 id|varchar(20)|PK  
 name|varchar(45)|NN  
 course_id|varchar(20)|NN FK(Course)
-status|boolean|NN
+status|boolean|NN|0：组建中 1：待审核 2：已通过
 max_member|int|NN  
 manager_id|varchar(20)|NN FK(User)  
 
