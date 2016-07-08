@@ -126,6 +126,7 @@ lastchange|timestamp|NN
 teacher_id|varchar(20)|NN FK(User)
 path|varchar(1024)|NN
 folder|boolean|NN
+course_id|varchar(20)||FK(Course)
 
 
 ***
