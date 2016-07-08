@@ -13,12 +13,12 @@
 * `stu_homework_score.jsp` 学生作业评分信息
 * `stu_homework_submit.jsp` 学生提交作业
 * `stu_index.jsp` 学生课程信息
-* `stu_myteam_manager.jsp` 学生课程信息
-* `stu_myteam_member.jsp` 学生课程信息
-* `stu_myteam_noteam.jsp` 学生课程信息
+* `stu_myteam_manager.jsp` 学生团队负责人团队页面
+* `stu_myteam_member.jsp` 学生团队成员团队页面
+* `stu_myteam_noteam.jsp` 学生无团队页面
 * `stu_resource.jsp` 学生资源页面
-* `stu_teaminfo.jsp` 学生课程信息
-* `stu_teamlist.jsp` 学生课程信息
+* `stu_teaminfo.jsp` 学生团队信息
+* `stu_teamlist.jsp` 学生团队列表
 
 教师页面
 -----------
