@@ -39,6 +39,7 @@ postition|varchar(45)|
 schedule|varchar(45)|上课时间
 category|boolean|NN|是否为组队课程
 description|varchar(100)| |课程描述
+max_member|int||组队最大人数
 
 
 ***
