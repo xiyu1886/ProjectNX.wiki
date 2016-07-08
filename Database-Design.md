@@ -122,7 +122,7 @@ comment|varchar(256)| |教师评语
 :-:|:-:|:-:|:-:
 id|varchar(20)|PK
 father_id|varchar(20)|FK(Resource)|
-name|varchar(45)|NN|
+name|varchar(256)|NN|
 lastchange|timestamp|NN
 teacher_id|varchar(20)|NN FK(User)
 path|varchar(1024)|NN
