@@ -16,6 +16,7 @@
 * `stu_myteam_manager.jsp` 学生团队负责人团队页面
 * `stu_myteam_member.jsp` 学生团队成员团队页面
 * `stu_myteam_noteam.jsp` 学生无团队页面
+* `stu_requestlist.jsp` 学生无团队页面
 * `stu_resource.jsp` 学生资源页面
 * `stu_teaminfo.jsp` 学生团队信息
 * `stu_teamlist.jsp` 学生团队列表
