@@ -30,6 +30,9 @@
 * `te_index.jsp` 教师课程信息
 * `te_resource` 教师资源页面
 * `te_studentlist` 学生名单
+* `te_teamcheck` 学生团队待审核名单
+* `te_teamlist` 学生团队名单
+* `te_teampassed` 团队已通过名单
 
 课程中心页面
 ------------
