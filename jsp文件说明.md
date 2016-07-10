@@ -1,11 +1,15 @@
-页面模块
+单独页面和模块
 -----------
+* `admin.jsp` 教务页面
+* `comment_board.jsp` 留言板
 * `header.jsp` 全页面共通的header
 * `login.jsp` 登录
+* `message_all.jsp` 全部系统消息
 * `navbar.jsp` 顶部黑色导航栏
 * `navbarcentr.jsp` 顶部黑色导航栏（课程选择页面专用）
 * `navstudentcolumn.jsp` 左侧学生导航栏
 * `navteachercolumn.jsp` 左侧教师导航栏
+* `usercenter.jsp` 课程选择页面
 
 学生页面
 -----------
@@ -29,13 +33,9 @@
 * `te_homework_score.jsp` 教师作业评分页面
 * `te_homework_submit.jsp` 教师发布作业
 * `te_index.jsp` 教师课程信息
-* `te_resource` 教师资源页面
-* `te_studentlist` 学生名单
-* `te_teamcheck` 学生团队待审核名单
-* `te_teamlist` 学生团队名单
-* `te_teampassed` 团队已通过名单
-
-课程中心页面
-------------
-* `usercenter.jsp` 课程选择页面
-* 
+* `te_resource.jsp` 教师资源页面
+* `te_studentlist.jsp` 学生名单
+* `te_teamcheck.jsp` 学生团队待审核名单
+* `te_teamlist.jsp` 学生团队名单
+* `te_teampassed.jsp` 团队已通过名单
+* `te_teampassed_add.jsp` 已通过团队添加成员
