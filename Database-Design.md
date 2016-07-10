@@ -157,4 +157,4 @@ comment|varchar(512)|NN
 :-:|:-:|:-:|:-:
 year|int|PK
 semester|int|PK
-week|Date|NN
+start_day|Date|NN
