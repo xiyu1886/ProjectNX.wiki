@@ -151,3 +151,10 @@ user_name|varchar(20)|NN
 mycharacter|int|NN|1：学生 2：教师 3：教务
 time|timestamp|NN
 comment|varchar(512)|NN
+
+## Semester
+**属性名**|**数据类型**|**约束**|**注释**
+:-:|:-:|:-:|:-:
+year|int|PK
+semester|int|PK
+week|Date|NN
