@@ -110,7 +110,7 @@ student_name|varchar(1024)|NN|
 group_id|varchar(20)| | 如果是小组作业，不为空
 course_id|varchar(20)|NN FK(Course)
 file_path|varchar(100)| 
-score|int|NN initial=0|如果教师没有批改，则为-1   
+score|int|NN initial=-1|如果教师没有批改，则为-1   
 task_id|varchar(20)|NN FK(Task)  
 text|varchar(1024)| |
 comment|varchar(256)| |教师评语
