@@ -148,6 +148,6 @@ status|boolean|NN|True:已读 False:未读
 id|varchar(20)|PK
 course_id|varchar(20)|NN FK(User)
 user_name|varchar(20)|NN
-character|int|NN|1：学生 2：教师 3：教务
+mycharacter|int|NN|1：学生 2：教师 3：教务
 time|timestamp|NN
 comment|varchar(512)|NN
