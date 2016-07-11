@@ -156,5 +156,5 @@ comment|varchar(512)|NN
 **属性名**|**数据类型**|**约束**|**注释**
 :-:|:-:|:-:|:-:
 year|int|PK
-semester|int|PK
+semester|int|PK|1：秋 2：春 3：夏
 start_day|Date|NN
